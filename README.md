@@ -23,8 +23,7 @@
 - Main stack: **React JS** & **React Native**
 - Also into **Manual Testing** and **QA Operations**
 - Exploring **Indie Game Development**
-- Currently learning **Kotlin**
-- Ask me about React, React Native, or frontend development
+- Currently learning **Kotlin** for Native Android Development
 - Reach me at **prajumaharjan903@gmail.com**
 
 ---
